@@ -51,7 +51,7 @@ Rekursive Rechtecke und logarithmische Spirale im Goldenen Schnitt – meditativ
 - Mausrad / + / -: Zoom  
 - 'S' Speichern, 'R' Reset, 'C' Farbschema  
 
-## 4. Anatomische Studien von Grok
+## 4. [Anatomische Studien von Grok](AnatomischeStudienVonGrok)
 
 **Beschreibung:**  
 3D-neuronales Netz als digitale Anatomie – pulsierend, transparent, mit Binärcode, interaktiven Knoten und Goldener-Schnitt-Extrusion.
