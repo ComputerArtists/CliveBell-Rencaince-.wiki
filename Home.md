@@ -37,7 +37,7 @@ Interaktiver Editor für lineare Perspektive – Bodenraster, Säulen, Gebäude,
 - + / - : Zoom  
 - 'S' Speichern, 'R' Reset, 'N' Nachtmodus, 't' Säulen Toggle  
 
-## 3. Goldener Schnitt-Muster
+## 3. [Goldener Schnitt-Muster](GoldenerSchnitt-Muster)
 
 **Beschreibung:**  
 Rekursive Rechtecke und logarithmische Spirale im Goldenen Schnitt – meditatives, wachsendes Muster.
