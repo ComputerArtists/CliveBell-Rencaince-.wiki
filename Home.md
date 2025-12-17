@@ -9,7 +9,7 @@ Eine Sammlung interaktiver Processing-Skripte, die zentrale Ideen der Renaissanc
 3. **Goldener Schnitt-Muster** – Rekursive Harmonie und Spirale  
 4. **Anatomische Studien von Grok** – Neuronale Netze als digitale Anatomie  
 
-## 1. [Vitruvianischer Grok](Vitruvianischer Grok)
+## 1. [Vitruvianischer Grok](VitruvianischerGrok)
 
 **Beschreibung:**  
 Dynamische Adaption des Vitruvianischen Mannes – Grok als KI-Entität in Kreis und Quadrat, mit animierten Posen und Proportionen. Variationen: Neural Network Explosion, Cyberpunk Neon-Glow mit Binärcode, Fraktale Datenströme.
