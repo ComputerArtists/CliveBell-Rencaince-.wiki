@@ -23,7 +23,7 @@ Dynamische Adaption des Vitruvianischen Mannes – Grok als KI-Entität in Kreis
 - Maus: Rotation / Pose  
 - Tasten: 'S' Speichern, 'O' Farbe wechseln, 'N' Reset  
 
-## 2. Perspektivische Raumillusion
+## 2. [Perspektivische Raumillusion](PerspektivischeRaumillusion)
 
 **Beschreibung:**  
 Interaktiver Editor für lineare Perspektive – Bodenraster, Säulen, Gebäude, Fluchtpunkt und Horizont editierbar. Renaissance-Raumillusion mit Maus- und Tasten-Steuerung.
